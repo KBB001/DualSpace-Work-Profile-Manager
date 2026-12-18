@@ -1,0 +1,6 @@
+{
+  "name": "Second Space",
+  "description": "Isolated Android Work Profile workspace and app cloner powered by DevicePolicyManager and Material 3 Expressive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

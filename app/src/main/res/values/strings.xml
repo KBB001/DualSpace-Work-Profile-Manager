@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Second Space</string>
+    <string name="device_admin_label">Second Space Profile Owner</string>
+    <string name="device_admin_description">Manages your isolated Second Space work profile, app freezing, and cross-profile privacy rules.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Spaces</string>
+    <string name="nav_settings">Privacy</string>
+
+    <!-- Setup / Onboarding -->
+    <string name="setup_badge">ANDROID WORK PROFILE</string>
+    <string name="setup_title">Create your isolated Second Space</string>
+    <string name="setup_subtitle">Run cloned apps in a hardware-backed Android Managed Profile with independent storage, freeze controls, and cross-profile privacy.</string>
+    <string name="setup_feature_clone_title">Clone &amp; isolate apps</string>
+    <string name="setup_feature_clone_desc">Keep separate accounts and app data isolated inside an official Android Work Profile.</string>
+    <string name="setup_feature_freeze_title">Freeze on demand</string>
+    <string name="setup_feature_freeze_desc">Suspend background activity and notifications for cloned apps using DevicePolicyManager.</string>
+    <string name="setup_feature_privacy_title">Strict privacy boundary</string>
+    <string name="setup_feature_privacy_desc">Block cross-profile clipboard leaks, caller ID lookup, or mute the entire space anytime.</string>
+    <string name="setup_cta_create">Create Second Space</string>
+    <string name="setup_cta_open_work">Open Second Space App</string>
+    <string name="setup_cta_refresh">Refresh Profile Status</string>
+    <string name="setup_provisioning_in_progress">Provisioning isolated Second Space…</string>
+    <string name="setup_detected_existing_title">Second Space already exists</string>
+    <string name="setup_detected_existing_desc">An active Work Profile was detected on this device. Open the Second Space copy of this app to manage cloned apps and policies.</string>
+    <string name="setup_not_supported">Managed Profiles are not supported on this device or OEM build.</string>
+    <string name="setup_provision_cancelled">Work Profile setup was cancelled or blocked by system policy.</string>
+    <string name="setup_hero_cd">Illustration showing two isolated crystalline digital workspaces</string>
+
+    <!-- Dashboard -->
+    <string name="space_main">Main Space</string>
+    <string name="space_second">Second Space</string>
+    <string name="search_apps_hint">Search apps by name or package…</string>
+    <string name="clear_search_cd">Clear search</string>
+    <string name="refresh_apps_cd">Refresh installed apps</string>
+    <string name="status_active">Active</string>
+    <string name="status_frozen">Frozen</string>
+    <string name="status_cloned">In Second Space</string>
+    <string name="status_quiet_mode">Space Paused</string>
+    <string name="action_clone">Clone to Space</string>
+    <string name="action_open">Open</string>
+    <string name="action_freeze">Freeze</string>
+    <string name="action_unfreeze">Unfreeze</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="apps_count_format">%1$d apps</string>
+    <string name="empty_apps_title">No matching apps</string>
+    <string name="empty_apps_desc">Try clearing your search filter or refresh the app inventory.</string>
+    <string name="empty_work_title">Second Space is ready</string>
+    <string name="empty_work_desc">Switch to Main Space to clone your first app into this isolated Work Profile.</string>
+    <string name="profile_banner_personal_title">Personal Profile View</string>
+    <string name="profile_banner_personal_desc">Apps cloned from Main Space launch in your Second Space via Play Store or system installer.</string>
+    <string name="profile_banner_work_title">Isolated Work Profile Active</string>
+    <string name="profile_banner_work_desc">Profile Owner privileges enabled. Freeze, launch, or remove cloned apps below.</string>
+
+    <!-- Settings / Privacy Isolation -->
+    <string name="settings_title">Privacy &amp; Isolation</string>
+    <string name="settings_subtitle">Control hardware-enforced boundaries between your Personal Profile and Second Space.</string>
+    <string name="settings_section_policies">Cross-Profile Boundaries</string>
+    <string name="settings_copy_paste_title">Block Cross-Profile Copy &amp; Paste</string>
+    <string name="settings_copy_paste_desc">Prevents clipboard data copied in Second Space from leaking into Main Space.</string>
+    <string name="settings_caller_id_title">Block Contact &amp; Caller ID Sharing</string>
+    <string name="settings_caller_id_desc">Hides Work Profile contacts from incoming call lookups and personal dialer search.</string>
+    <string name="settings_quiet_mode_title">Pause &amp; Mute Second Space</string>
+    <string name="settings_quiet_mode_desc">Stops all Second Space background processes, sync, and notifications via Quiet Mode.</string>
+    <string name="settings_section_status">Profile Environment</string>
+    <string name="settings_profile_mode">Active Context</string>
+    <string name="settings_mode_profile_owner">Profile Owner (Second Space)</string>
+    <string name="settings_mode_personal">Personal Profile</string>
+    <string name="settings_owner_badge">DevicePolicyManager Active</string>
+    <string name="settings_personal_notice">Policy toggles require running inside the Second Space (Work Profile) copy of the app.</string>
+    <string name="settings_open_work_copy">Launch Second Space Copy</string>
+    <string name="settings_danger_zone">Danger Zone</string>
+    <string name="settings_destroy_title">Destroy Second Space</string>
+    <string name="settings_destroy_desc">Permanently wipes the entire Work Profile, all cloned apps, and isolated data.</string>
+    <string name="settings_destroy_button">Destroy Second Space</string>
+    <string name="destroy_dialog_title">Destroy Second Space?</string>
+    <string name="destroy_dialog_body">This will permanently erase the Work Profile, uninstall all cloned apps, and delete every file inside Second Space. Your Main Space apps remain untouched.</string>
+    <string name="destroy_dialog_confirm">Wipe &amp; Destroy</string>
+    <string name="destroy_dialog_cancel">Cancel</string>
+</resources>
