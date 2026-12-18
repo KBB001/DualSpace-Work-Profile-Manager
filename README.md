@@ -56,7 +56,7 @@ Second Space uses Android's official enterprise isolation APIs (`DevicePolicyMan
 
 ## Automated GitHub Releases (CI/CD)
 
-This repository includes `.github/workflows/release.yml`, which runs unit/Robolectric tests and builds signed **APK** and **AAB** artifacts whenever you push a version tag (e.g., `v1.0.0`).
+This repository includes `.github/workflows/android-build.yml`, which runs unit/Robolectric tests, builds Debug APKs on `main`, and builds signed **APK** and **AAB** artifacts whenever you push a version tag (e.g., `v1.0.0`).
 
 ### Configure Signing Secrets
 

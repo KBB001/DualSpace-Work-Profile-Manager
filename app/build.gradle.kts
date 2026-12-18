@@ -17,8 +17,8 @@ android {
     applicationId = "com.aistudio.secondspace.k7m4xp"
     minSdk = 26
     targetSdk = 36
-    versionCode = 1
-    versionName = "1.0"
+    versionCode = (project.findProperty("VERSION_CODE") as String?)?.toIntOrNull() ?: 1
+    versionName = (project.findProperty("VERSION_NAME") as String?) ?: "1.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
