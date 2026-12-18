@@ -77,4 +77,33 @@
     <string name="destroy_dialog_body">This will permanently erase the Work Profile, uninstall all cloned apps, and delete every file inside Second Space. Your Main Space apps remain untouched.</string>
     <string name="destroy_dialog_confirm">Wipe &amp; Destroy</string>
     <string name="destroy_dialog_cancel">Cancel</string>
+
+    <!-- Status & Error Feedback -->
+    <string name="msg_profile_not_found">Second Space profile was not found.</string>
+    <string name="msg_work_app_not_installed">Second Space app is not yet installed in the Work Profile.</string>
+    <string name="msg_enabled_system_app">Enabled %1$s in Second Space.</string>
+    <string name="msg_opened_play_store">Opened Play Store install flow for %1$s.</string>
+    <string name="msg_opened_store_listing">Opened store listing for %1$s.</string>
+    <string name="msg_target_profile_unavailable">Target profile is unavailable.</string>
+    <string name="msg_no_launchable_activity">No launchable activity for %1$s.</string>
+    <string name="msg_freeze_requires_work_profile">Open the Second Space copy of the app to freeze or unfreeze apps.</string>
+    <string name="msg_freeze_system_prevented">System prevented changing suspend state for %1$s.</string>
+    <string name="msg_policy_requires_second_space">Policy controls require running inside Second Space.</string>
+    <string name="msg_caller_id_requires_second_space">Caller ID policy requires running inside Second Space.</string>
+    <string name="msg_quiet_mode_api_required">Quiet Mode requires Android 9 or higher.</string>
+    <string name="msg_quiet_mode_no_profile">No Second Space profile found.</string>
+    <string name="msg_quiet_mode_requires_confirmation">System requires confirmation or default launcher role to toggle Quiet Mode.</string>
+    <string name="msg_quiet_mode_denied">Quiet Mode toggle denied by system policy on this OEM build.</string>
+    <string name="msg_wipe_requires_work_profile">Open the Second Space copy of the app to wipe the Work Profile.</string>
+    <string name="msg_error_launch_second_space">Unable to launch Second Space app.</string>
+    <string name="msg_error_clone_app">Unable to clone %1$s.</string>
+    <string name="msg_error_open_app">Unable to open %1$s.</string>
+    <string name="msg_app_frozen">%1$s frozen in Second Space</string>
+    <string name="msg_app_unfrozen">%1$s unfrozen</string>
+    <string name="msg_error_update_freeze">Unable to update freeze state.</string>
+    <string name="msg_error_uninstall">Unable to start uninstall flow.</string>
+    <string name="msg_error_clipboard_policy">Unable to update clipboard policy.</string>
+    <string name="msg_error_caller_id_policy">Unable to update caller ID policy.</string>
+    <string name="msg_error_quiet_mode">Unable to update Quiet Mode.</string>
+    <string name="msg_error_wipe_space">Unable to wipe Second Space.</string>
 </resources>

@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Второе пространство</string>
+    <string name="device_admin_label">Владелец профиля «Второе пространство»</string>
+    <string name="device_admin_description">Управляет изолированным рабочим профилем «Второе пространство», заморозкой приложений и правилами приватности между профилями.</string>
+
+    <!-- Навигация -->
+    <string name="nav_dashboard">Пространства</string>
+    <string name="nav_settings">Приватность</string>
+
+    <!-- Настройка / Онбординг -->
+    <string name="setup_badge">РАБОЧИЙ ПРОФИЛЬ ANDROID</string>
+    <string name="setup_title">Создайте изолированное Второе пространство</string>
+    <string name="setup_subtitle">Запускайте клонированные приложения в аппаратно изолированном рабочем профиле Android с отдельным хранилищем, заморозкой и строгой приватностью.</string>
+    <string name="setup_feature_clone_title">Клонирование и изоляция приложений</string>
+    <string name="setup_feature_clone_desc">Храните отдельные аккаунты и данные приложений в официальном рабочем профиле Android.</string>
+    <string name="setup_feature_freeze_title">Заморозка по требованию</string>
+    <string name="setup_feature_freeze_desc">Приостанавливайте фоновую работу и уведомления клонированных приложений через DevicePolicyManager.</string>
+    <string name="setup_feature_privacy_title">Строгие границы приватности</string>
+    <string name="setup_feature_privacy_desc">Блокируйте утечку буфера обмена, определитель номера между профилями или отключайте весь профиль в любое время.</string>
+    <string name="setup_cta_create">Создать Второе пространство</string>
+    <string name="setup_cta_open_work">Открыть Второе пространство</string>
+    <string name="setup_cta_refresh">Обновить статус профиля</string>
+    <string name="setup_provisioning_in_progress">Создание изолированного Второго пространства…</string>
+    <string name="setup_detected_existing_title">Второе пространство уже создано</string>
+    <string name="setup_detected_existing_desc">На устройстве обнаружен активный рабочий профиль. Откройте копию приложения во Втором пространстве для управления приложениями и политиками.</string>
+    <string name="setup_not_supported">Рабочие профили не поддерживаются на этом устройстве или прошивке.</string>
+    <string name="setup_provision_cancelled">Создание рабочего профиля отменено или заблокировано системной политикой.</string>
+    <string name="setup_hero_cd">Иллюстрация двух изолированных цифровых рабочих пространств</string>
+
+    <!-- Панель приложений -->
+    <string name="space_main">Основное</string>
+    <string name="space_second">Второе</string>
+    <string name="search_apps_hint">Поиск по названию или пакету…</string>
+    <string name="clear_search_cd">Очистить поиск</string>
+    <string name="refresh_apps_cd">Обновить список приложений</string>
+    <string name="status_active">Активно</string>
+    <string name="status_frozen">Заморожено</string>
+    <string name="status_cloned">Во Втором</string>
+    <string name="status_quiet_mode">Профиль на паузе</string>
+    <string name="action_clone">Клонировать</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_freeze">Заморозить</string>
+    <string name="action_unfreeze">Разморозить</string>
+    <string name="action_uninstall">Удалить</string>
+    <string name="apps_count_format">Приложений: %1$d</string>
+    <string name="empty_apps_title">Приложения не найдены</string>
+    <string name="empty_apps_desc">Попробуйте очистить строку поиска или обновить список приложений.</string>
+    <string name="empty_work_title">Второе пространство готово</string>
+    <string name="empty_work_desc">Переключитесь в Основное пространство, чтобы клонировать первое приложение в этот изолированный профиль.</string>
+    <string name="profile_banner_personal_title">Режим личного профиля</string>
+    <string name="profile_banner_personal_desc">Клонируемые приложения открываются для установки во Втором пространстве через Play Маркет или системный установщик.</string>
+    <string name="profile_banner_work_title">Изолированный рабочий профиль активен</string>
+    <string name="profile_banner_work_desc">Права владельца профиля активны. Замораживайте, запускайте или удаляйте клонированные приложения ниже.</string>
+
+    <!-- Настройки и изоляция -->
+    <string name="settings_title">Приватность и изоляция</string>
+    <string name="settings_subtitle">Управляйте системными границами между личным профилем и Вторым пространством.</string>
+    <string name="settings_section_policies">Межпрофильные ограничения</string>
+    <string name="settings_copy_paste_title">Запретить копирование между профилями</string>
+    <string name="settings_copy_paste_desc">Не даёт данным буфера обмена из Второго пространства попадать в Основное пространство.</string>
+    <string name="settings_caller_id_title">Скрыть контакты и определитель номера</string>
+    <string name="settings_caller_id_desc">Скрывает контакты рабочего профиля от входящих вызовов и поиска в личной звонилке.</string>
+    <string name="settings_quiet_mode_title">Приостановить Второе пространство</string>
+    <string name="settings_quiet_mode_desc">Останавливает все фоновые процессы, синхронизацию и уведомления Второго пространства (Quiet Mode).</string>
+    <string name="settings_section_status">Среда профиля</string>
+    <string name="settings_profile_mode">Текущий контекст</string>
+    <string name="settings_mode_profile_owner">Владелец профиля (Второе пространство)</string>
+    <string name="settings_mode_personal">Личный профиль</string>
+    <string name="settings_owner_badge">DevicePolicyManager активен</string>
+    <string name="settings_personal_notice">Управление политиками доступно только из копии приложения внутри Второго пространства.</string>
+    <string name="settings_open_work_copy">Открыть копию во Втором пространстве</string>
+    <string name="settings_danger_zone">Опасная зона</string>
+    <string name="settings_destroy_title">Удалить Второе пространство</string>
+    <string name="settings_destroy_desc">Безвозвратно стирает весь рабочий профиль, все клонированные приложения и изолированные данные.</string>
+    <string name="settings_destroy_button">Удалить Второе пространство</string>
+    <string name="destroy_dialog_title">Удалить Второе пространство?</string>
+    <string name="destroy_dialog_body">Рабочий профиль будет полностью стёрт, все клонированные приложения и файлы внутри Второго пространства будут удалены. Приложения в Основном пространстве не пострадают.</string>
+    <string name="destroy_dialog_confirm">Стереть и удалить</string>
+    <string name="destroy_dialog_cancel">Отмена</string>
+
+    <!-- Сообщения и ошибки -->
+    <string name="msg_profile_not_found">Профиль «Второе пространство» не найден.</string>
+    <string name="msg_work_app_not_installed">Приложение ещё не установлено внутри рабочего профиля.</string>
+    <string name="msg_enabled_system_app">Приложение %1$s включено во Втором пространстве.</string>
+    <string name="msg_opened_play_store">Открыта страница установки %1$s в Play Маркете.</string>
+    <string name="msg_opened_store_listing">Открыта страница приложения %1$s.</string>
+    <string name="msg_target_profile_unavailable">Целевой профиль недоступен.</string>
+    <string name="msg_no_launchable_activity">У приложения %1$s нет запускаемого экрана.</string>
+    <string name="msg_freeze_requires_work_profile">Откройте копию приложения во Втором пространстве для заморозки и разморозки.</string>
+    <string name="msg_freeze_system_prevented">Система запретила изменять заморозку для %1$s.</string>
+    <string name="msg_policy_requires_second_space">Управление политиками доступно только внутри Второго пространства.</string>
+    <string name="msg_caller_id_requires_second_space">Настройка определителя номера доступна только внутри Второго пространства.</string>
+    <string name="msg_quiet_mode_api_required">Тихий режим требует Android 9 или выше.</string>
+    <string name="msg_quiet_mode_no_profile">Второе пространство не найдено.</string>
+    <string name="msg_quiet_mode_requires_confirmation">Система требует подтверждения или прав лаунчера по умолчанию для переключения тихого режима.</string>
+    <string name="msg_quiet_mode_denied">Переключение тихого режима запрещено системной политикой на этой прошивке.</string>
+    <string name="msg_wipe_requires_work_profile">Откройте копию приложения во Втором пространстве для удаления рабочего профиля.</string>
+    <string name="msg_error_launch_second_space">Не удалось открыть приложение во Втором пространстве.</string>
+    <string name="msg_error_clone_app">Не удалось клонировать %1$s.</string>
+    <string name="msg_error_open_app">Не удалось открыть %1$s.</string>
+    <string name="msg_app_frozen">%1$s заморожено во Втором пространстве</string>
+    <string name="msg_app_unfrozen">%1$s разморожено</string>
+    <string name="msg_error_update_freeze">Не удалось изменить состояние заморозки.</string>
+    <string name="msg_error_uninstall">Не удалось запустить удаление.</string>
+    <string name="msg_error_clipboard_policy">Не удалось обновить политику буфера обмена.</string>
+    <string name="msg_error_caller_id_policy">Не удалось обновить политику определителя номера.</string>
+    <string name="msg_error_quiet_mode">Не удалось переключить тихий режим.</string>
+    <string name="msg_error_wipe_space">Не удалось удалить Второе пространство.</string>
+</resources>

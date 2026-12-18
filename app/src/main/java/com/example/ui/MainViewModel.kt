@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Intent
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.R
 import com.example.work.InstalledApp
 import com.example.work.PrivacySettings
 import com.example.work.ProfileRole
@@ -124,7 +125,9 @@ class MainViewModel(
 
     fun onOpenSecondSpaceApp() {
         workProfileManager.openSecondSpaceSelf()
-            .onFailure { error -> emitMessage(error.message ?: "Unable to launch Second Space app.") }
+            .onFailure { error ->
+                emitMessage(error.message ?: str(R.string.msg_error_launch_second_space))
+            }
     }
 
     fun onCloneApp(packageName: String) {
@@ -134,7 +137,7 @@ class MainViewModel(
                 refreshProfileState()
             }
             .onFailure { error ->
-                emitMessage(error.message ?: "Unable to clone $packageName.")
+                emitMessage(error.message ?: str(R.string.msg_error_clone_app, packageName))
             }
     }
 
@@ -142,7 +145,7 @@ class MainViewModel(
         val inSecondSpace = _uiState.value.selectedTab == SpaceTab.SECOND_SPACE
         workProfileManager.openApp(packageName, inSecondSpace)
             .onFailure { error ->
-                emitMessage(error.message ?: "Unable to open $packageName.")
+                emitMessage(error.message ?: str(R.string.msg_error_open_app, packageName))
             }
     }
 
@@ -156,15 +159,15 @@ class MainViewModel(
                 .onSuccess {
                     emitMessage(
                         if (targetFrozen) {
-                            "${app.label} frozen in Second Space"
+                            str(R.string.msg_app_frozen, app.label)
                         } else {
-                            "${app.label} unfrozen"
+                            str(R.string.msg_app_unfrozen, app.label)
                         }
                     )
                     refreshProfileState()
                 }
                 .onFailure { error ->
-                    emitMessage(error.message ?: "Unable to update freeze state.")
+                    emitMessage(error.message ?: str(R.string.msg_error_update_freeze))
                 }
         }
     }
@@ -172,7 +175,7 @@ class MainViewModel(
     fun onUninstallApp(packageName: String) {
         workProfileManager.uninstallApp(packageName)
             .onFailure { error ->
-                emitMessage(error.message ?: "Unable to start uninstall flow.")
+                emitMessage(error.message ?: str(R.string.msg_error_uninstall))
             }
     }
 
@@ -192,7 +195,7 @@ class MainViewModel(
                     }
                 }
                 .onFailure { error ->
-                    emitMessage(error.message ?: "Unable to update clipboard policy.")
+                    emitMessage(error.message ?: str(R.string.msg_error_clipboard_policy))
                 }
         }
     }
@@ -213,7 +216,7 @@ class MainViewModel(
                     }
                 }
                 .onFailure { error ->
-                    emitMessage(error.message ?: "Unable to update caller ID policy.")
+                    emitMessage(error.message ?: str(R.string.msg_error_caller_id_policy))
                 }
         }
     }
@@ -234,7 +237,7 @@ class MainViewModel(
                     }
                 }
                 .onFailure { error ->
-                    emitMessage(error.message ?: "Unable to update Quiet Mode.")
+                    emitMessage(error.message ?: str(R.string.msg_error_quiet_mode))
                 }
         }
     }
@@ -251,8 +254,12 @@ class MainViewModel(
         _uiState.update { it.copy(showDestroyDialog = false) }
         workProfileManager.destroySecondSpace()
             .onFailure { error ->
-                emitMessage(error.message ?: "Unable to wipe Second Space.")
+                emitMessage(error.message ?: str(R.string.msg_error_wipe_space))
             }
+    }
+
+    private fun str(resId: Int, vararg args: Any): String {
+        return getApplication<Application>().getString(resId, *args)
     }
 
     private fun emitMessage(message: String) {

@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Екінші кеңістік</string>
+    <string name="device_admin_label">«Екінші кеңістік» профилінің иесі</string>
+    <string name="device_admin_description">Оқшауланған «Екінші кеңістік» жұмыс профилін, қолданбаларды қатыруды және профильаралық құпиялық ережелерін басқарады.</string>
+
+    <!-- Навигация -->
+    <string name="nav_dashboard">Кеңістіктер</string>
+    <string name="nav_settings">Құпиялық</string>
+
+    <!-- Баптау / Онбординг -->
+    <string name="setup_badge">ANDROID ЖҰМЫС ПРОФИЛІ</string>
+    <string name="setup_title">Оқшауланған Екінші кеңістікті жасаңыз</string>
+    <string name="setup_subtitle">Клондалған қолданбаларды бөлек жады, қатыру мүмкіндігі және профильаралық құпиялығы бар аппараттық оқшауланған Android жұмыс профилінде іске қосыңыз.</string>
+    <string name="setup_feature_clone_title">Қолданбаларды клондау және оқшаулау</string>
+    <string name="setup_feature_clone_desc">Бөлек тіркелгілер мен қолданба деректерін ресми Android жұмыс профилінде сақтаңыз.</string>
+    <string name="setup_feature_freeze_title">Қажет кезде қатыру</string>
+    <string name="setup_feature_freeze_desc">DevicePolicyManager арқылы клондалған қолданбалардың фондық жұмысы мен хабарландыруларын тоқтатыңыз.</string>
+    <string name="setup_feature_privacy_title">Қатаң құпиялық шекарасы</string>
+    <string name="setup_feature_privacy_desc">Профильдер арасында алмасу буфері мен нөмір анықтауыштың бөлісілуін бұғаттаңыз немесе кеңістікті кез келген уақытта өшіріңіз.</string>
+    <string name="setup_cta_create">Екінші кеңістікті жасау</string>
+    <string name="setup_cta_open_work">Екінші кеңістікті ашу</string>
+    <string name="setup_cta_refresh">Профиль күйін жаңарту</string>
+    <string name="setup_provisioning_in_progress">Оқшауланған Екінші кеңістік жасалуда…</string>
+    <string name="setup_detected_existing_title">Екінші кеңістік бұрыннан бар</string>
+    <string name="setup_detected_existing_desc">Құрылғыда белсенді жұмыс профилі анықталды. Қолданбалар мен саясаттарды басқару үшін Екінші кеңістіктегі көшірмесін ашыңыз.</string>
+    <string name="setup_not_supported">Бұл құрылғыда немесе жүйе нұсқасында жұмыс профильдеріне қолдау көрсетілмейді.</string>
+    <string name="setup_provision_cancelled">Жұмыс профилін баптаудан бас тартылды немесе жүйе саясатымен бұғатталды.</string>
+    <string name="setup_hero_cd">Екі оқшауланған цифрлық жұмыс кеңістігінің иллюстрациясы</string>
+
+    <!-- Басқару тақтасы -->
+    <string name="space_main">Негізгі</string>
+    <string name="space_second">Екінші</string>
+    <string name="search_apps_hint">Атауы немесе бумасы бойынша іздеу…</string>
+    <string name="clear_search_cd">Іздеуді тазарту</string>
+    <string name="refresh_apps_cd">Қолданбалар тізімін жаңарту</string>
+    <string name="status_active">Белсенді</string>
+    <string name="status_frozen">Қатырылған</string>
+    <string name="status_cloned">Екіншіде бар</string>
+    <string name="status_quiet_mode">Кеңістік кідіртілді</string>
+    <string name="action_clone">Клондау</string>
+    <string name="action_open">Ашу</string>
+    <string name="action_freeze">Қатыру</string>
+    <string name="action_unfreeze">Белсендіру</string>
+    <string name="action_uninstall">Жою</string>
+    <string name="apps_count_format">%1$d қолданба</string>
+    <string name="empty_apps_title">Сәйкес қолданба табылмады</string>
+    <string name="empty_apps_desc">Іздеу сүзгісін тазартып көріңіз немесе тізімді жаңартыңыз.</string>
+    <string name="empty_work_title">Екінші кеңістік дайын</string>
+    <string name="empty_work_desc">Осы оқшауланған жұмыс профиліне алғашқы қолданбаны клондау үшін Негізгі кеңістікке өтіңіз.</string>
+    <string name="profile_banner_personal_title">Жеке профиль көрінісі</string>
+    <string name="profile_banner_personal_desc">Негізгі кеңістіктен клондалған қолданбалар Екінші кеңістікте Play Market немесе жүйелік орнатқыш арқылы ашылады.</string>
+    <string name="profile_banner_work_title">Оқшауланған жұмыс профилі белсенді</string>
+    <string name="profile_banner_work_desc">Профиль иесінің құқықтары қосулы. Төменде клондалған қолданбаларды қатырып, ашып немесе жойыңыз.</string>
+
+    <!-- Баптаулар және оқшаулау -->
+    <string name="settings_title">Құпиялық және оқшаулау</string>
+    <string name="settings_subtitle">Жеке профиль мен Екінші кеңістік арасындағы аппараттық шекараларды басқарыңыз.</string>
+    <string name="settings_section_policies">Профильаралық шектеулер</string>
+    <string name="settings_copy_paste_title">Профильаралық көшіруді бұғаттау</string>
+    <string name="settings_copy_paste_desc">Екінші кеңістікте көшірілген деректердің Негізгі кеңістікке өтуіне жол бермейді.</string>
+    <string name="settings_caller_id_title">Контактілер мен нөмір анықтауышты жасыру</string>
+    <string name="settings_caller_id_desc">Жұмыс профилінің контактілерін кіріс қоңыраулардан және жеке іздеуден жасырады.</string>
+    <string name="settings_quiet_mode_title">Екінші кеңістікті кідірту</string>
+    <string name="settings_quiet_mode_desc">Тыныш режим (Quiet Mode) арқылы Екінші кеңістіктің барлық фондық процестері мен хабарландыруларын тоқтатады.</string>
+    <string name="settings_section_status">Профиль ортасы</string>
+    <string name="settings_profile_mode">Белсенді контекст</string>
+    <string name="settings_mode_profile_owner">Профиль иесі (Екінші кеңістік)</string>
+    <string name="settings_mode_personal">Жеке профиль</string>
+    <string name="settings_owner_badge">DevicePolicyManager белсенді</string>
+    <string name="settings_personal_notice">Саясат қосқыштары қолданбаның Екінші кеңістік (жұмыс профилі) ішіндегі көшірмесінде ғана жұмыс істейді.</string>
+    <string name="settings_open_work_copy">Екінші кеңістіктегі көшірмесін ашу</string>
+    <string name="settings_danger_zone">Қауіпті аймақ</string>
+    <string name="settings_destroy_title">Екінші кеңістікті жою</string>
+    <string name="settings_destroy_desc">Бүкіл жұмыс профилін, барлық клондалған қолданбаларды және оқшауланған деректерді түбегейлі өшіреді.</string>
+    <string name="settings_destroy_button">Екінші кеңістікті жою</string>
+    <string name="destroy_dialog_title">Екінші кеңістікті жою керек пе?</string>
+    <string name="destroy_dialog_body">Бұл жұмыс профилін түбегейлі өшіреді, барлық клондалған қолданбалар мен Екінші кеңістіктегі файлдарды жояды. Негізгі кеңістіктегі қолданбаларға әсер етпейді.</string>
+    <string name="destroy_dialog_confirm">Тазарту және жою</string>
+    <string name="destroy_dialog_cancel">Бас тарту</string>
+
+    <!-- Хабарламалар мен қателер -->
+    <string name="msg_profile_not_found">«Екінші кеңістік» профилі табылмады.</string>
+    <string name="msg_work_app_not_installed">Қолданба жұмыс профиліне әлі орнатылмаған.</string>
+    <string name="msg_enabled_system_app">%1$s Екінші кеңістікте қосылды.</string>
+    <string name="msg_opened_play_store">%1$s үшін Play Market орнату беті ашылды.</string>
+    <string name="msg_opened_store_listing">%1$s дүкен беті ашылды.</string>
+    <string name="msg_target_profile_unavailable">Мақсатты профиль қолжетімсіз.</string>
+    <string name="msg_no_launchable_activity">%1$s үшін іске қосылатын экран табылмады.</string>
+    <string name="msg_freeze_requires_work_profile">Қолданбаларды қатыру немесе белсендіру үшін Екінші кеңістіктегі көшірмесін ашыңыз.</string>
+    <string name="msg_freeze_system_prevented">Жүйе %1$s күйін өзгертуге рұқсат бермеді.</string>
+    <string name="msg_policy_requires_second_space">Саясатты басқару Екінші кеңістік ішінде ғана қолжетімді.</string>
+    <string name="msg_caller_id_requires_second_space">Нөмір анықтауыш саясаты Екінші кеңістік ішінде ғана қолжетімді.</string>
+    <string name="msg_quiet_mode_api_required">Тыныш режим Android 9 немесе одан жоғары нұсқаны қажет етеді.</string>
+    <string name="msg_quiet_mode_no_profile">Екінші кеңістік профилі табылмады.</string>
+    <string name="msg_quiet_mode_requires_confirmation">Тыныш режимді ауыстыру үшін жүйелік растау немесе әдепкі лаунчер рөлі қажет.</string>
+    <string name="msg_quiet_mode_denied">Бұл құрылғы нұсқасында тыныш режимді ауыстыруға жүйе тыйым салған.</string>
+    <string name="msg_wipe_requires_work_profile">Жұмыс профилін өшіру үшін Екінші кеңістіктегі көшірмесін ашыңыз.</string>
+    <string name="msg_error_launch_second_space">Екінші кеңістік қолданбасын ашу мүмкін болмады.</string>
+    <string name="msg_error_clone_app">%1$s қолданбасын клондау мүмкін болмады.</string>
+    <string name="msg_error_open_app">%1$s қолданбасын ашу мүмкін болмады.</string>
+    <string name="msg_app_frozen">%1$s Екінші кеңістікте қатырылды</string>
+    <string name="msg_app_unfrozen">%1$s белсендірілді</string>
+    <string name="msg_error_update_freeze">Қатыру күйін жаңарту мүмкін болмады.</string>
+    <string name="msg_error_uninstall">Жою процесін бастау мүмкін болмады.</string>
+    <string name="msg_error_clipboard_policy">Алмасу буфері саясатын жаңарту мүмкін болмады.</string>
+    <string name="msg_error_caller_id_policy">Нөмір анықтауыш саясатын жаңарту мүмкін болмады.</string>
+    <string name="msg_error_quiet_mode">Тыныш режимді жаңарту мүмкін болмады.</string>
+    <string name="msg_error_wipe_space">Екінші кеңістікті жою мүмкін болмады.</string>
+</resources>

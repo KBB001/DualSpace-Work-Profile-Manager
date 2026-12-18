@@ -17,6 +17,7 @@ import android.os.Process
 import android.os.UserHandle
 import android.os.UserManager
 import com.example.MainActivity
+import com.example.R
 import com.example.admin.MyDeviceAdminReceiver
 
 /**
@@ -149,7 +150,9 @@ class WorkProfileManager(private val context: Context) {
 
     fun openSecondSpaceSelf(): Result<Unit> {
         val targetHandle = findSecondaryUserHandle()
-            ?: return Result.failure(IllegalStateException("Second Space profile was not found."))
+            ?: return Result.failure(
+                IllegalStateException(appContext.getString(R.string.msg_profile_not_found))
+            )
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
             val crossProfile = crossProfileApps
@@ -169,7 +172,7 @@ class WorkProfileManager(private val context: Context) {
         val activityInfo = safeGetActivityList(targetHandle)
             .firstOrNull { it.applicationInfo.packageName == appContext.packageName }
             ?: return Result.failure(
-                IllegalStateException("Second Space app is not yet installed in the Work Profile.")
+                IllegalStateException(appContext.getString(R.string.msg_work_app_not_installed))
             )
 
         return try {
@@ -187,7 +190,7 @@ class WorkProfileManager(private val context: Context) {
         if (devicePolicyManager.isProfileOwnerApp(appContext.packageName)) {
             try {
                 devicePolicyManager.enableSystemApp(adminComponent, packageName)
-                return Result.success("Enabled $packageName in Second Space.")
+                return Result.success(appContext.getString(R.string.msg_enabled_system_app, packageName))
             } catch (_: IllegalArgumentException) {
                 // Not a system app; fall through to Play Store install flow.
             } catch (_: SecurityException) {
@@ -204,7 +207,7 @@ class WorkProfileManager(private val context: Context) {
 
         return try {
             appContext.startActivity(marketIntent)
-            Result.success("Opened Play Store install flow for $packageName.")
+            Result.success(appContext.getString(R.string.msg_opened_play_store, packageName))
         } catch (_: ActivityNotFoundException) {
             val webIntent = Intent(
                 Intent.ACTION_VIEW,
@@ -214,7 +217,7 @@ class WorkProfileManager(private val context: Context) {
             }
             try {
                 appContext.startActivity(webIntent)
-                Result.success("Opened store listing for $packageName.")
+                Result.success(appContext.getString(R.string.msg_opened_store_listing, packageName))
             } catch (e: Exception) {
                 Result.failure(e)
             }
@@ -228,11 +231,15 @@ class WorkProfileManager(private val context: Context) {
             inSecondSpace -> findSecondaryUserHandle()
             role == ProfileRole.WORK_PROFILE_OWNER -> findSecondaryUserHandle()
             else -> Process.myUserHandle()
-        } ?: return Result.failure(IllegalStateException("Target profile is unavailable."))
+        } ?: return Result.failure(
+            IllegalStateException(appContext.getString(R.string.msg_target_profile_unavailable))
+        )
 
         val activityInfo = safeGetActivityList(targetHandle)
             .firstOrNull { it.applicationInfo.packageName == packageName }
-            ?: return Result.failure(IllegalStateException("No launchable activity for $packageName."))
+            ?: return Result.failure(
+                IllegalStateException(appContext.getString(R.string.msg_no_launchable_activity, packageName))
+            )
 
         return try {
             launcherApps.startMainActivity(activityInfo.componentName, targetHandle, null, null)
@@ -245,7 +252,7 @@ class WorkProfileManager(private val context: Context) {
     fun setAppFrozen(packageName: String, freeze: Boolean): Result<Unit> {
         if (!devicePolicyManager.isProfileOwnerApp(appContext.packageName)) {
             return Result.failure(
-                IllegalStateException("Open the Second Space copy of the app to freeze or unfreeze apps.")
+                IllegalStateException(appContext.getString(R.string.msg_freeze_requires_work_profile))
             )
         }
         return try {
@@ -256,7 +263,9 @@ class WorkProfileManager(private val context: Context) {
             )
             if (failedPackages.contains(packageName)) {
                 Result.failure(
-                    IllegalStateException("System prevented changing suspend state for $packageName.")
+                    IllegalStateException(
+                        appContext.getString(R.string.msg_freeze_system_prevented, packageName)
+                    )
                 )
             } else {
                 Result.success(Unit)
@@ -284,7 +293,7 @@ class WorkProfileManager(private val context: Context) {
     fun setDisallowCrossProfileCopyPaste(disallow: Boolean): Result<Unit> {
         if (!devicePolicyManager.isProfileOwnerApp(appContext.packageName)) {
             return Result.failure(
-                IllegalStateException("Policy controls require running inside Second Space.")
+                IllegalStateException(appContext.getString(R.string.msg_policy_requires_second_space))
             )
         }
         return try {
@@ -308,7 +317,7 @@ class WorkProfileManager(private val context: Context) {
     fun setCrossProfileCallerIdDisabled(disabled: Boolean): Result<Unit> {
         if (!devicePolicyManager.isProfileOwnerApp(appContext.packageName)) {
             return Result.failure(
-                IllegalStateException("Caller ID policy requires running inside Second Space.")
+                IllegalStateException(appContext.getString(R.string.msg_caller_id_requires_second_space))
             )
         }
         return try {
@@ -321,13 +330,17 @@ class WorkProfileManager(private val context: Context) {
 
     fun setQuietModeEnabled(enabled: Boolean): Result<Unit> {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P) {
-            return Result.failure(IllegalStateException("Quiet Mode requires Android 9 or higher."))
+            return Result.failure(
+                IllegalStateException(appContext.getString(R.string.msg_quiet_mode_api_required))
+            )
         }
         val workHandle = when (detectProfileRole()) {
             ProfileRole.WORK_PROFILE_OWNER -> Process.myUserHandle()
             ProfileRole.PERSONAL_WITH_WORK_PROFILE -> findSecondaryUserHandle()
             ProfileRole.PERSONAL_NO_WORK_PROFILE -> null
-        } ?: return Result.failure(IllegalStateException("No Second Space profile found."))
+        } ?: return Result.failure(
+            IllegalStateException(appContext.getString(R.string.msg_quiet_mode_no_profile))
+        )
 
         return try {
             val changed = userManager.requestQuietModeEnabled(enabled, workHandle)
@@ -335,12 +348,14 @@ class WorkProfileManager(private val context: Context) {
                 Result.success(Unit)
             } else {
                 Result.failure(
-                    IllegalStateException("System requires confirmation or default launcher role to toggle Quiet Mode.")
+                    IllegalStateException(
+                        appContext.getString(R.string.msg_quiet_mode_requires_confirmation)
+                    )
                 )
             }
         } catch (e: SecurityException) {
             Result.failure(
-                IllegalStateException("Quiet Mode toggle denied by system policy on this OEM build.", e)
+                IllegalStateException(appContext.getString(R.string.msg_quiet_mode_denied), e)
             )
         }
     }
@@ -348,7 +363,7 @@ class WorkProfileManager(private val context: Context) {
     fun destroySecondSpace(): Result<Unit> {
         if (!devicePolicyManager.isProfileOwnerApp(appContext.packageName)) {
             return Result.failure(
-                IllegalStateException("Open the Second Space copy of the app to wipe the Work Profile.")
+                IllegalStateException(appContext.getString(R.string.msg_wipe_requires_work_profile))
             )
         }
         return try {

@@ -1,5 +1,7 @@
 # Second Space
 
+**Language:** English | [Русский](README.ru.md) | [Қазақша](README.kk.md)
+
 An open-source **Android Work Profile (Managed Profile) & App Cloner** built with **Kotlin 2.x**, **Jetpack Compose**, and **Material 3 Expressive**, targeting **Android 16 (API 36)**.
 
 Second Space uses Android's official enterprise isolation APIs (`DevicePolicyManager`, `DeviceAdminReceiver`, `LauncherApps`, `CrossProfileApps`, and `UserManager`) to create a hardware-backed isolated workspace on your device—no root required.

@@ -185,4 +185,24 @@ class SecondSpaceRobolectricTest {
         composeRule.onNodeWithTag("confirm_destroy_button").performClick()
         assertTrue(destroyConfirmed)
     }
+
+    @Test
+    @Config(qualifiers = "ru")
+    fun `russian localization resolves strings and formats`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        assertEquals("Второе пространство", context.getString(R.string.app_name))
+        assertEquals("Создать Второе пространство", context.getString(R.string.setup_cta_create))
+        assertEquals("Приложений: 5", context.getString(R.string.apps_count_format, 5))
+        assertEquals("Signal заморожено во Втором пространстве", context.getString(R.string.msg_app_frozen, "Signal"))
+    }
+
+    @Test
+    @Config(qualifiers = "kk")
+    fun `kazakh localization resolves strings and formats`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        assertEquals("Екінші кеңістік", context.getString(R.string.app_name))
+        assertEquals("Екінші кеңістікті жасау", context.getString(R.string.setup_cta_create))
+        assertEquals("5 қолданба", context.getString(R.string.apps_count_format, 5))
+        assertEquals("Signal Екінші кеңістікте қатырылды", context.getString(R.string.msg_app_frozen, "Signal"))
+    }
 }
